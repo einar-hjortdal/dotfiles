@@ -1,0 +1,10 @@
+theme = einar
+layout = terminal
+mono_font = Cascadia Code PL
+blink_colon = false
+background = blur
+blur_strength = 15
+vignette = 0
+success_color = #a6e3a1
+caps_lock_color = #f38ba8
+blur_in = true
